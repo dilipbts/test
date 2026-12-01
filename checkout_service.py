@@ -7,4 +7,4 @@ def process_order(cart_total: float, promo_discount: float) -> dict:
     return {
         "status": "confirmed",
         "total_payable": payable_amount,
-    }
+    
